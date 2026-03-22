@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674840435522",
+    "project_id": "thithi-dbaa9",
+    "storage_bucket": "thithi-dbaa9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674840435522:android:d9ed2ec25a469459bf86db",
+        "android_client_info": {
+          "package_name": "com.example.thi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmYU8yOYVbk3FC7-uvI_yGGq0gswf0Qo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
